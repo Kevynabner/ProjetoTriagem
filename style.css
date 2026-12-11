@@ -1,0 +1,41 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #123b70;
+}
+
+.header {
+    background: linear-gradient(120deg, #123b70, #155eef);
+    color: white;
+    padding: 35px 0;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #155eef;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.required::after {
+    content: " *";
+    color: red;
+}
+
+.btn-primary {
+    background-color: #155eef;
+}
+
