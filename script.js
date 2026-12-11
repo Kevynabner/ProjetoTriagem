@@ -97,7 +97,7 @@ formLogin.addEventListener("submit", function(event) {
 
     if (user === "admin" && password === "admin") {
 
-        window.location.href = "index.html";
+        window.location.href = "inicial.html";
 
     } else {
 
