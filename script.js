@@ -95,7 +95,7 @@ formLogin.addEventListener("submit", function(event) {
     const user = document.getElementById("usuario").value;
     const password = document.getElementById("senha").value;
 
-    if (user === "admin" && password === "admin") {
+    if (user === "admin" && password === "admin" || (user === "Admin" && password === "Admin")) {
 
         window.location.href = "inicial.html";
 
