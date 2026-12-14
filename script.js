@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const prioridade = document.getElementById("prioridade");
     const logar = document.getElementById("login");
     const usuario = document.getElementById("usuario");
-    const senha = getElementById("senha");
+    const senha = document.getElementById("senha");
     
 
     formulario.addEventListener("submit", function (event) {
@@ -143,6 +143,9 @@ document.addEventListener("DOMContentLoaded", function() {
     botaoSair.addEventListener("click", function(event) {
 
         event.preventDefault();
+
+
+
 
         // Limpa os dados da sessão
         sessionStorage.clear();
